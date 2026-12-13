@@ -9,6 +9,20 @@ import NotFound from './pages/NotFound';
 
 import { CartProvider, useCart } from './context/CartContext';
 
+function BackToTop() {
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  };
+
+  return (
+    <button className="back-to-top" onClick={scrollToTop}>
+      ↑ Back to Top
+    </button>
+  );
+}
 function StoreApp() {
   const {
     cart,
@@ -49,6 +63,7 @@ function StoreApp() {
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
+      <BackToTop />
     </BrowserRouter>
   );
 }

@@ -531,3 +531,20 @@
 .empty-cart .continue-button:hover {
   background: #5638c9;
 }
+.back-to-top {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 22px;
+  background: #6c4ce4;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.back-to-top:hover {
+  background: #5638c9;
+}
