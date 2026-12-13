@@ -68,7 +68,10 @@ function Home({ onAddToCart }) {
 
       <section className="products-section">
         <h2>Our Products</h2>
-
+         
+         <p className="product-count">
+  Showing {filteredProducts.length} products
+</p>
         <div className="filters">
           <input
             type="text"

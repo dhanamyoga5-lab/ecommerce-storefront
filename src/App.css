@@ -473,3 +473,10 @@
   padding-top: 15px;
   margin-top: 20px !important;
 }
+/* Product Count */
+.product-count {
+  color: #777;
+  font-size: 14px;
+  margin-top: -12px;
+  margin-bottom: 20px;
+}
