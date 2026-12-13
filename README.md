@@ -1,16 +1,74 @@
-# React + Vite
+ShopEase – E-Commerce Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Project Description
 
-Currently, two official plugins are available:
+ShopEase is a responsive e-commerce storefront developed using React. It allows users to browse products, search and filter items, view product details, and manage their shopping cart.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Product information is fetched dynamically from the Fake Store API.
 
-## React Compiler
+Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://ecommerce-storefront-lime-tau.vercel.app
 
-## Expanding the ESLint configuration
+GitHub Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+https://github.com/dhanamyoga5-lab/ecommerce-storefront
+
+Features
+
+- Dynamic product listing using Fake Store API.
+- Search products by title.
+- Filter products by category.
+- Sort products by price (Low to High and High to Low).
+- View individual product details.
+- Add products to shopping cart.
+- Increase and decrease product quantities.
+- Remove products from cart.
+- Automatic grand total calculation.
+- Cart data persistence using Local Storage.
+- Responsive design for desktop, tablet and mobile.
+- Loading and error handling.
+- Custom 404 page.
+
+Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Fake Store API
+- Vite
+- Git and GitHub
+- Vercel
+
+Installation and Setup
+
+1. Clone the repository:
+   
+   "git clone https://github.com/dhanamyoga5-lab/ecommerce-storefront.git"
+
+2. Navigate to the project folder:
+   
+   "cd ecommerce-storefront"
+
+3. Install dependencies:
+   
+   "npm install"
+
+4. Start the development server:
+   
+   "npm run dev"
+
+5. Open the local URL displayed in the terminal.
+
+API Used
+
+Fake Store API: https://fakestoreapi.com/
+
+
+Deployment
+
+Deployed using Vercel.
+
+Live Website: https://ecommerce-storefront-lime-tau.vercel.app
