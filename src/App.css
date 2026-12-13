@@ -480,3 +480,16 @@
   margin-top: -12px;
   margin-bottom: 20px;
 }
+/* Clear Search Button */
+.clear-search {
+  background: #eee;
+  color: #444;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.clear-search:hover {
+  background: #ddd;
+}

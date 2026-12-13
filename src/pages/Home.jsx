@@ -79,7 +79,13 @@ function Home({ onAddToCart }) {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
-
+          <button
+  type="button"
+  onClick={() => setSearch('')}
+  className="clear-search"
+>
+  Clear
+</button>
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value)}
