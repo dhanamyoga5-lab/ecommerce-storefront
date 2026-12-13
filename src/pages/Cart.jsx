@@ -71,9 +71,13 @@ function Cart({ cart, onIncrease, onDecrease, onRemove }) {
       </div>
 
       <div className="cart-summary">
-        <h2>Order Summary</h2>
-        <h3>Grand Total: ${grandTotal.toFixed(2)}</h3>
+  <h2>Order Summary</h2>
 
+  <p>
+    Total Items: {cart.reduce((total, item) => total + item.quantity, 0)}
+  </p>
+
+  <h3>Grand Total: ${grandTotal.toFixed(2)}</h3>
         <Link to="/" className="continue-button">
           Continue Shopping
         </Link>
