@@ -11,36 +11,36 @@ function Home({ onAddToCart }) {
   const [category, setCategory] = useState('all');
   const [sort, setSort] = useState('');
 
-  useEffect(() => {
-    const fetchProducts = async () => {
-      try {
-        setLoading(true);
-        setError('');
+ const fetchProducts = async () => {
+  try {
+    setLoading(true);
+    setError('');
 
-        const [productResponse, categoryResponse] =
-          await Promise.all([
-            fetch('https://fakestoreapi.com/products'),
-            fetch('https://fakestoreapi.com/products/categories')
-          ]);
+    const [productResponse, categoryResponse] =
+      await Promise.all([
+        fetch('https://fakestoreapi.com/products'),
+        fetch('https://fakestoreapi.com/products/categories')
+      ]);
 
-        if (!productResponse.ok || !categoryResponse.ok) {
-          throw new Error('Failed to load products.');
-        }
+    if (!productResponse.ok || !categoryResponse.ok) {
+      throw new Error('Failed to load products.');
+    }
 
-        const productData = await productResponse.json();
-        const categoryData = await categoryResponse.json();
+    const productData = await productResponse.json();
+    const categoryData = await categoryResponse.json();
 
-        setProducts(productData);
-        setCategories(categoryData);
-      } catch (err) {
-        setError('Unable to load products. Please try again.');
-      } finally {
-        setLoading(false);
-      }
-    };
+    setProducts(productData);
+    setCategories(categoryData);
+  } catch (err) {
+    setError('Unable to load products. Please try again.');
+  } finally {
+    setLoading(false);
+  }
+};
 
-    fetchProducts();
-  }, []);
+useEffect(() => {
+  fetchProducts();
+}, []);
 
   let filteredProducts = products.filter((product) => {
     const matchesSearch = product.title
@@ -110,8 +110,14 @@ function Home({ onAddToCart }) {
 
         {loading && <p className="status-message">Loading products...</p>}
 
-        {error && <p className="error-message">{error}</p>}
-
+        {error && (
+  <div className="error-message">
+    <p>{error}</p>
+    <button type="button" onClick={fetchProducts}>
+      Try Again
+    </button>
+  </div>
+)}
         {!loading && !error && (
           <div className="products-grid">
             {filteredProducts.length > 0 ? (
