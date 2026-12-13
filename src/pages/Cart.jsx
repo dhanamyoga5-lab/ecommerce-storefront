@@ -10,12 +10,13 @@ function Cart({ cart, onIncrease, onDecrease, onRemove }) {
   if (cart.length === 0) {
     return (
       <div className="empty-cart">
-        <h1>Your Cart is Empty 🛒</h1>
-        <p>You haven't added any products yet.</p>
-        <Link to="/" className="continue-button">
-          Continue Shopping
-        </Link>
-      </div>
+  <div className="empty-cart-icon">🛍️</div>
+  <h1>Your Cart is Empty!</h1>
+  <p>Looks like you haven't added anything to your cart yet.</p>
+  <Link to="/" className="continue-button">
+    Start Shopping
+  </Link>
+</div>
     );
   }
 

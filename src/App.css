@@ -493,3 +493,41 @@
 .clear-search:hover {
   background: #ddd;
 }
+.empty-cart {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+  border-radius: 12px;
+  margin: 30px auto;
+  max-width: 600px;
+}
+
+.empty-cart-icon {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.empty-cart h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.empty-cart p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.empty-cart .continue-button {
+  display: inline-block;
+  background: #6c4ce4;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.empty-cart .continue-button:hover {
+  background: #5638c9;
+}
