@@ -7,7 +7,7 @@ function ProductCard({ product, onAddToCart }) {
       <Link to={`/product/${product.id}`}>
         <img
           src={product.image}
-          alt={product.title}
+         alt={`${product.title} product image`}
           className="product-image"
         />
       </Link>
@@ -25,9 +25,13 @@ function ProductCard({ product, onAddToCart }) {
         <div className="product-bottom">
           <strong>${product.price.toFixed(2)}</strong>
 
-          <button onClick={() => onAddToCart(product)}>
-            Add to Cart
-          </button>
+          <button
+  type="button"
+  aria-label={`Add ${product.title} to cart`}
+  onClick={() => onAddToCart(product)}
+>
+  Add to Cart
+</button>
         </div>
 
         <Link
