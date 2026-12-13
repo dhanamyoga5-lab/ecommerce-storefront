@@ -548,3 +548,52 @@
 .back-to-top:hover {
   background: #5638c9;
 }
+/* Extra Small Screen Improvements */
+@media (max-width: 400px) {
+  .navbar {
+    padding: 12px 4%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .hero h1 {
+    font-size: 23px;
+  }
+
+  .product-card {
+    padding: 12px;
+  }
+
+  .product-image {
+    height: 160px;
+  }
+
+  .product-bottom strong {
+    font-size: 15px;
+  }
+
+  .product-bottom button {
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .cart-item {
+    flex-wrap: wrap;
+  }
+}
