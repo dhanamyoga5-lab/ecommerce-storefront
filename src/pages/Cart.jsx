@@ -34,27 +34,37 @@ function Cart({ cart, onIncrease, onDecrease, onRemove }) {
               <p>${item.price.toFixed(2)}</p>
 
               <div className="quantity-controls">
-                <button onClick={() => onDecrease(item.id)}>
-                  -
-                </button>
+  <button
+    type="button"
+    aria-label={`Decrease quantity of ${item.title}`}
+    onClick={() => onDecrease(item.id)}
+  >
+    -
+  </button>
 
-                <span>{item.quantity}</span>
+  <span>{item.quantity}</span>
 
-                <button onClick={() => onIncrease(item.id)}>
-                  +
-                </button>
-              </div>
+  <button
+    type="button"
+    aria-label={`Increase quantity of ${item.title}`}
+    onClick={() => onIncrease(item.id)}
+  >
+    +
+  </button>
+</div>
 
               <p>
                 Item Total: ${(item.price * item.quantity).toFixed(2)}
               </p>
 
               <button
-                className="remove-button"
-                onClick={() => onRemove(item.id)}
-              >
-                Remove
-              </button>
+  type="button"
+  className="remove-button"
+  aria-label={`Remove ${item.title} from cart`}
+  onClick={() => onRemove(item.id)}
+>
+  Remove
+</button>
             </div>
           </div>
         ))}
